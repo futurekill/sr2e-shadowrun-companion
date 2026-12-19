@@ -1,6 +1,6 @@
 # Shadowrun 2E: Shadowrun Companion
 
-A Foundry VTT V13 module bringing *Shadowrun Companion: Beyond the Shadows* (FASA 7905) to the [Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) (`sr2e`). The full **Edges & Flaws** catalog (48 edges, 38 flaws; point values from the master table, p.36) and 14 metahuman variant races (p.39–44).
+A Foundry VTT module bringing *Shadowrun Companion: Beyond the Shadows* (FASA 7905) to the [Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) (`sr2e`). The full **Edges & Flaws** catalog (48 edges, 38 flaws; point values from the master table, p.36) and 14 metahuman variant races (p.39–44).
 
 ## Contents
 
@@ -18,7 +18,7 @@ A Foundry VTT V13 module bringing *Shadowrun Companion: Beyond the Shadows* (FAS
 
 ## Requirements
 
-- Foundry VTT V13
+- Foundry VTT V13 or V14
 - The `sr2e` system, version 0.125.0 or later
 
 ## Installation

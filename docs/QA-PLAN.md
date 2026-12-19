@@ -22,3 +22,6 @@ Run before every release. Automated checks first, then the in-Foundry pass.
 - The priority panel uses the Shapeshifter table (Attributes B = 24) and warns until Race is A.
 - Shift to animal form: Body +5, Strength +5, Willpower −2, worn armor drops out; Shift back restores it.
 - Each of the six items sets its own species (Fox, Leopard, Seal, Tiger, Wolf).
+
+## Foundry v14
+- [x] On 14.369 every pack opens with no invalid entry (2026-12-19). Repeat on each new v14 build the table moves to.
